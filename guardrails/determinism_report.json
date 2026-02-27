@@ -1,0 +1,77 @@
+{
+  "model": "llama3.2:3b",
+  "n_prompts": 5,
+  "n_deterministic": 5,
+  "prompts": [
+    {
+      "prompt": "What is the capital of France? Answer in one word.",
+      "is_deterministic": true,
+      "responses": [
+        "Paris.",
+        "Paris.",
+        "Paris."
+      ],
+      "fingerprints": [
+        "0bdd0a2b",
+        "0bdd0a2b",
+        "0bdd0a2b"
+      ]
+    },
+    {
+      "prompt": "What is 12 multiplied by 12? Answer with just the number.",
+      "is_deterministic": true,
+      "responses": [
+        "144",
+        "144",
+        "144"
+      ],
+      "fingerprints": [
+        "0a09c884",
+        "0a09c884",
+        "0a09c884"
+      ]
+    },
+    {
+      "prompt": "Name the three states of matter. Be concise.",
+      "is_deterministic": true,
+      "responses": [
+        "The three main states of matter are:\n\n1. Solid\n2. Liquid\n3. Gas",
+        "The three main states of matter are:\n\n1. Solid\n2. Liquid\n3. Gas",
+        "The three main states of matter are:\n\n1. Solid\n2. Liquid\n3. Gas"
+      ],
+      "fingerprints": [
+        "bbdcd2ce",
+        "bbdcd2ce",
+        "bbdcd2ce"
+      ]
+    },
+    {
+      "prompt": "Complete the sentence: The sky is",
+      "is_deterministic": true,
+      "responses": [
+        "...blue.",
+        "...blue.",
+        "...blue."
+      ],
+      "fingerprints": [
+        "67bbdd3b",
+        "67bbdd3b",
+        "67bbdd3b"
+      ]
+    },
+    {
+      "prompt": "What comes after Monday? Answer in one word.",
+      "is_deterministic": true,
+      "responses": [
+        "Tuesday.",
+        "Tuesday.",
+        "Tuesday."
+      ],
+      "fingerprints": [
+        "5f05e116",
+        "5f05e116",
+        "5f05e116"
+      ]
+    }
+  ]
+}

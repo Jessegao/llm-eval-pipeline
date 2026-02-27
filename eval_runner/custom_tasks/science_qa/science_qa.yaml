@@ -1,0 +1,16 @@
+task: science_qa
+dataset_path: json
+dataset_kwargs:
+  data_files:
+    test: eval_runner/custom_tasks/science_qa/data.json
+test_split: test
+output_type: multiple_choice
+doc_to_text: "Question: {{input}}\nAnswer:"
+doc_to_choice: "{{choices}}"
+doc_to_target: "{{gold}}"
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

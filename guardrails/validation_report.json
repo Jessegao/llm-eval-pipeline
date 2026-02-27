@@ -1,0 +1,35 @@
+{
+  "model": "llama3.2:3b",
+  "n_cases": 4,
+  "n_passed": 2,
+  "cases": [
+    {
+      "prompt": "Answer with a single letter only (A, B, C, or D).\n\nWhat is the chemical symbol for gold?\nA) Go\nB) Gd",
+      "raw_output": "C.",
+      "passed": false,
+      "failed_rule": "single_letter_answer",
+      "fixed_output": "C"
+    },
+    {
+      "prompt": "What is the powerhouse of the cell?\nA) Nucleus\nB) Ribosome\nC) Mitochondria\nD) Golgi apparatus\n\nAnswe",
+      "raw_output": "The correct answer is C) Mitochondria.",
+      "passed": false,
+      "failed_rule": "single_letter_answer",
+      "fixed_output": "C"
+    },
+    {
+      "prompt": "What year did World War II end? Answer with just the year.",
+      "raw_output": "1945",
+      "passed": true,
+      "failed_rule": "all_passed",
+      "fixed_output": null
+    },
+    {
+      "prompt": "What is 144 divided by 12? Answer with just the number.",
+      "raw_output": "12",
+      "passed": true,
+      "failed_rule": "all_passed",
+      "fixed_output": null
+    }
+  ]
+}

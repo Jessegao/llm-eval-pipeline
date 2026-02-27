@@ -1,0 +1,102 @@
+[
+  {
+    "input": "What is the chemical symbol for gold?",
+    "choices": ["Go", "Gd", "Au", "Ag"],
+    "gold": 2
+  },
+  {
+    "input": "Which planet is closest to the Sun?",
+    "choices": ["Venus", "Mercury", "Mars", "Earth"],
+    "gold": 1
+  },
+  {
+    "input": "What is the powerhouse of the cell?",
+    "choices": ["Nucleus", "Ribosome", "Mitochondria", "Golgi apparatus"],
+    "gold": 2
+  },
+  {
+    "input": "At what temperature does water boil at sea level (Celsius)?",
+    "choices": ["90", "95", "100", "105"],
+    "gold": 2
+  },
+  {
+    "input": "What is the speed of light in a vacuum (approximately)?",
+    "choices": ["3 x 10^6 m/s", "3 x 10^8 m/s", "3 x 10^10 m/s", "3 x 10^12 m/s"],
+    "gold": 1
+  },
+  {
+    "input": "Which gas makes up the majority of Earth's atmosphere?",
+    "choices": ["Oxygen", "Carbon dioxide", "Argon", "Nitrogen"],
+    "gold": 3
+  },
+  {
+    "input": "What is the atomic number of carbon?",
+    "choices": ["4", "6", "8", "12"],
+    "gold": 1
+  },
+  {
+    "input": "Which of Newton's laws states that F = ma?",
+    "choices": ["First law", "Second law", "Third law", "Law of gravitation"],
+    "gold": 1
+  },
+  {
+    "input": "What is the half-life of Carbon-14 approximately?",
+    "choices": ["570 years", "5,730 years", "57,300 years", "573,000 years"],
+    "gold": 1
+  },
+  {
+    "input": "Which subatomic particle has a negative charge?",
+    "choices": ["Proton", "Neutron", "Electron", "Quark"],
+    "gold": 2
+  },
+  {
+    "input": "What is the most abundant element in the universe?",
+    "choices": ["Helium", "Carbon", "Oxygen", "Hydrogen"],
+    "gold": 3
+  },
+  {
+    "input": "What type of bond involves the sharing of electron pairs?",
+    "choices": ["Ionic bond", "Covalent bond", "Hydrogen bond", "Metallic bond"],
+    "gold": 1
+  },
+  {
+    "input": "What is the unit of electrical resistance?",
+    "choices": ["Volt", "Ampere", "Ohm", "Watt"],
+    "gold": 2
+  },
+  {
+    "input": "Which organelle is responsible for protein synthesis?",
+    "choices": ["Lysosome", "Mitochondria", "Ribosome", "Vacuole"],
+    "gold": 2
+  },
+  {
+    "input": "What is the pH of a neutral solution at 25°C?",
+    "choices": ["0", "7", "10", "14"],
+    "gold": 1
+  },
+  {
+    "input": "What phenomenon describes the bending of light as it passes through a medium?",
+    "choices": ["Reflection", "Diffraction", "Refraction", "Absorption"],
+    "gold": 2
+  },
+  {
+    "input": "Which law states that energy cannot be created or destroyed?",
+    "choices": ["Zeroth law of thermodynamics", "First law of thermodynamics", "Second law of thermodynamics", "Third law of thermodynamics"],
+    "gold": 1
+  },
+  {
+    "input": "What is the process by which plants make food using sunlight?",
+    "choices": ["Respiration", "Fermentation", "Photosynthesis", "Transpiration"],
+    "gold": 2
+  },
+  {
+    "input": "What particle is exchanged in electromagnetic interactions?",
+    "choices": ["Gluon", "W boson", "Photon", "Graviton"],
+    "gold": 2
+  },
+  {
+    "input": "Which DNA base pairs with Adenine in a DNA double helix?",
+    "choices": ["Guanine", "Cytosine", "Uracil", "Thymine"],
+    "gold": 3
+  }
+]

@@ -1,0 +1,521 @@
+{
+  "results": {
+    "science_qa": {
+      "name": "science_qa",
+      "alias": "science_qa",
+      "sample_len": 5,
+      "acc,none": 0.6,
+      "acc_stderr,none": 0.24494897427831783
+    }
+  },
+  "group_subtasks": {},
+  "configs": {
+    "science_qa": {
+      "task": "science_qa",
+      "dataset_path": "json",
+      "dataset_kwargs": {
+        "data_files": {
+          "test": "eval_runner/custom_tasks/science_qa/data.json"
+        }
+      },
+      "test_split": "test",
+      "doc_to_text": "Question: {{input}}\nAnswer:",
+      "doc_to_target": "{{gold}}",
+      "unsafe_code": false,
+      "doc_to_choice": "{{choices}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "default",
+        "split": null,
+        "process_docs": null,
+        "fewshot_indices": null,
+        "samples": null,
+        "doc_to_text": "Question: {{input}}\nAnswer:",
+        "doc_to_choice": "{{choices}}",
+        "doc_to_target": "{{gold}}",
+        "gen_prefix": null,
+        "fewshot_delimiter": "\n\n",
+        "target_delimiter": " "
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "config_source": "/Users/jessegao/Desktop/Evaluation/llm-eval-pipeline/eval_runner/custom_tasks/science_qa/science_qa.yaml"
+      }
+    }
+  },
+  "versions": {
+    "science_qa": 1.0
+  },
+  "n-shot": {
+    "science_qa": 0
+  },
+  "higher_is_better": {
+    "science_qa": {
+      "acc": true
+    }
+  },
+  "n-samples": {
+    "science_qa": {
+      "original": 20,
+      "effective": 5
+    }
+  },
+  "samples": {
+    "science_qa": [
+      {
+        "doc_id": 0,
+        "doc": {
+          "input": "What is the chemical symbol for gold?",
+          "choices": [
+            "Go",
+            "Gd",
+            "Au",
+            "Ag"
+          ],
+          "gold": 2
+        },
+        "target": 2,
+        "arguments": [
+          [
+            "Question: What is the chemical symbol for gold?\nAnswer:",
+            " Go"
+          ],
+          [
+            "Question: What is the chemical symbol for gold?\nAnswer:",
+            " Gd"
+          ],
+          [
+            "Question: What is the chemical symbol for gold?\nAnswer:",
+            " Au"
+          ],
+          [
+            "Question: What is the chemical symbol for gold?\nAnswer:",
+            " Ag"
+          ]
+        ],
+        "resps": [
+          [
+            [
+              0.0,
+              true
+            ]
+          ],
+          [
+            [
+              -0.0,
+              true
+            ]
+          ],
+          [
+            [
+              0.0,
+              true
+            ]
+          ],
+          [
+            [
+              -0.0,
+              true
+            ]
+          ]
+        ],
+        "filtered_resps": [
+          [
+            0.0,
+            true
+          ],
+          [
+            -0.0,
+            true
+          ],
+          [
+            0.0,
+            true
+          ],
+          [
+            -0.0,
+            true
+          ]
+        ],
+        "filter": "none",
+        "metrics": [
+          "acc"
+        ],
+        "doc_hash": "6aecdb4618906ec7328a233757ef54062f00b1c797361fc12f5740315d73f3f0",
+        "prompt_hash": "4411f5a5b13f6227bf3c76f38ab4c09fcef172ded740b600a620542707fb8ef2",
+        "target_hash": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+        "acc": 0.0
+      },
+      {
+        "doc_id": 1,
+        "doc": {
+          "input": "Which planet is closest to the Sun?",
+          "choices": [
+            "Venus",
+            "Mercury",
+            "Mars",
+            "Earth"
+          ],
+          "gold": 1
+        },
+        "target": 1,
+        "arguments": [
+          [
+            "Question: Which planet is closest to the Sun?\nAnswer:",
+            " Venus"
+          ],
+          [
+            "Question: Which planet is closest to the Sun?\nAnswer:",
+            " Mercury"
+          ],
+          [
+            "Question: Which planet is closest to the Sun?\nAnswer:",
+            " Mars"
+          ],
+          [
+            "Question: Which planet is closest to the Sun?\nAnswer:",
+            " Earth"
+          ]
+        ],
+        "resps": [
+          [
+            [
+              -6.0,
+              false
+            ]
+          ],
+          [
+            [
+              0.0,
+              true
+            ]
+          ],
+          [
+            [
+              -5.0,
+              false
+            ]
+          ],
+          [
+            [
+              -6.0,
+              false
+            ]
+          ]
+        ],
+        "filtered_resps": [
+          [
+            -6.0,
+            false
+          ],
+          [
+            0.0,
+            true
+          ],
+          [
+            -5.0,
+            false
+          ],
+          [
+            -6.0,
+            false
+          ]
+        ],
+        "filter": "none",
+        "metrics": [
+          "acc"
+        ],
+        "doc_hash": "df067d2077f5d8aec4ab2259d34604d80de914804675dc49ecd6d8836d99ae14",
+        "prompt_hash": "9b73db6f6fd121f124cf7e34b0a9a11ad1196269d0e03fa07ba757dbd25434e0",
+        "target_hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "acc": 1.0
+      },
+      {
+        "doc_id": 2,
+        "doc": {
+          "input": "What is the powerhouse of the cell?",
+          "choices": [
+            "Nucleus",
+            "Ribosome",
+            "Mitochondria",
+            "Golgi apparatus"
+          ],
+          "gold": 2
+        },
+        "target": 2,
+        "arguments": [
+          [
+            "Question: What is the powerhouse of the cell?\nAnswer:",
+            " Nucleus"
+          ],
+          [
+            "Question: What is the powerhouse of the cell?\nAnswer:",
+            " Ribosome"
+          ],
+          [
+            "Question: What is the powerhouse of the cell?\nAnswer:",
+            " Mitochondria"
+          ],
+          [
+            "Question: What is the powerhouse of the cell?\nAnswer:",
+            " Golgi apparatus"
+          ]
+        ],
+        "resps": [
+          [
+            [
+              -4.2857142857142865,
+              false
+            ]
+          ],
+          [
+            [
+              -1.25,
+              false
+            ]
+          ],
+          [
+            [
+              0.0,
+              true
+            ]
+          ],
+          [
+            [
+              -4.0,
+              false
+            ]
+          ]
+        ],
+        "filtered_resps": [
+          [
+            -4.2857142857142865,
+            false
+          ],
+          [
+            -1.25,
+            false
+          ],
+          [
+            0.0,
+            true
+          ],
+          [
+            -4.0,
+            false
+          ]
+        ],
+        "filter": "none",
+        "metrics": [
+          "acc"
+        ],
+        "doc_hash": "705d9b1ec5b39ff54bfacdbc51ffcd529e10ab5fb98851a0fd4d331758fe94a6",
+        "prompt_hash": "2afd73eafd564999da268d20e4fb71253de69d5617dd0c31de97623836903d8a",
+        "target_hash": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+        "acc": 1.0
+      },
+      {
+        "doc_id": 3,
+        "doc": {
+          "input": "At what temperature does water boil at sea level (Celsius)?",
+          "choices": [
+            "90",
+            "95",
+            "100",
+            "105"
+          ],
+          "gold": 2
+        },
+        "target": 2,
+        "arguments": [
+          [
+            "Question: At what temperature does water boil at sea level (Celsius)?\nAnswer:",
+            " 90"
+          ],
+          [
+            "Question: At what temperature does water boil at sea level (Celsius)?\nAnswer:",
+            " 95"
+          ],
+          [
+            "Question: At what temperature does water boil at sea level (Celsius)?\nAnswer:",
+            " 100"
+          ],
+          [
+            "Question: At what temperature does water boil at sea level (Celsius)?\nAnswer:",
+            " 105"
+          ]
+        ],
+        "resps": [
+          [
+            [
+              -5.0,
+              false
+            ]
+          ],
+          [
+            [
+              -10.0,
+              false
+            ]
+          ],
+          [
+            [
+              0.0,
+              true
+            ]
+          ],
+          [
+            [
+              -3.333333333333334,
+              false
+            ]
+          ]
+        ],
+        "filtered_resps": [
+          [
+            -5.0,
+            false
+          ],
+          [
+            -10.0,
+            false
+          ],
+          [
+            0.0,
+            true
+          ],
+          [
+            -3.333333333333334,
+            false
+          ]
+        ],
+        "filter": "none",
+        "metrics": [
+          "acc"
+        ],
+        "doc_hash": "d7d0fae2d4c1b84b51711ccf33a7371778aa7b05f3b88b0dba6737f51e04a5fa",
+        "prompt_hash": "c9ac3f2f847ed309d38ae35edd8e884603e0070acb479311d33abb5a565304f1",
+        "target_hash": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+        "acc": 1.0
+      },
+      {
+        "doc_id": 4,
+        "doc": {
+          "input": "What is the speed of light in a vacuum (approximately)?",
+          "choices": [
+            "3 x 10^6 m/s",
+            "3 x 10^8 m/s",
+            "3 x 10^10 m/s",
+            "3 x 10^12 m/s"
+          ],
+          "gold": 1
+        },
+        "target": 1,
+        "arguments": [
+          [
+            "Question: What is the speed of light in a vacuum (approximately)?\nAnswer:",
+            " 3 x 10^6 m/s"
+          ],
+          [
+            "Question: What is the speed of light in a vacuum (approximately)?\nAnswer:",
+            " 3 x 10^8 m/s"
+          ],
+          [
+            "Question: What is the speed of light in a vacuum (approximately)?\nAnswer:",
+            " 3 x 10^10 m/s"
+          ],
+          [
+            "Question: What is the speed of light in a vacuum (approximately)?\nAnswer:",
+            " 3 x 10^12 m/s"
+          ]
+        ],
+        "resps": [
+          [
+            [
+              -5.0,
+              false
+            ]
+          ],
+          [
+            [
+              -5.0,
+              false
+            ]
+          ],
+          [
+            [
+              -5.384615384615384,
+              false
+            ]
+          ],
+          [
+            [
+              -5.384615384615384,
+              false
+            ]
+          ]
+        ],
+        "filtered_resps": [
+          [
+            -5.0,
+            false
+          ],
+          [
+            -5.0,
+            false
+          ],
+          [
+            -5.384615384615384,
+            false
+          ],
+          [
+            -5.384615384615384,
+            false
+          ]
+        ],
+        "filter": "none",
+        "metrics": [
+          "acc"
+        ],
+        "doc_hash": "fd9d94a4778ddcd48957c5cf4ef7a13c37e2a41242af4d1b32ffdce935ac98b5",
+        "prompt_hash": "cf98964850f48c1e60b4cebc362a14a00e9c4994f4f5c718b758f8e18951ddd2",
+        "target_hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "acc": 0.0
+      }
+    ]
+  },
+  "config": {
+    "model": "ollama",
+    "model_args": "model=llama3.2:3b",
+    "batch_size": null,
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": null,
+    "limit": 5.0,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": null,
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": 1771970849.560004,
+  "pretty_env_info": "PyTorch version: 2.10.0\nIs debug build: False\nCUDA used to build PyTorch: None\nROCM used to build PyTorch: N/A\n\nOS: macOS 15.7.3 (arm64)\nGCC version: Could not collect\nClang version: 17.0.0 (clang-1700.6.3.2)\nCMake version: Could not collect\nLibc version: N/A\n\nPython version: 3.12.12 (main, Oct  9 2025, 11:07:00) [Clang 17.0.0 (clang-1700.6.3.2)] (64-bit runtime)\nPython platform: macOS-15.7.3-arm64-arm-64bit\nIs CUDA available: False\nCUDA runtime version: No CUDA\nCUDA_MODULE_LOADING set to: N/A\nGPU models and configuration: No CUDA\nNvidia driver version: No CUDA\ncuDNN version: No CUDA\nIs XPU available: False\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: True\nCaching allocator config: N/A\n\nCPU:\nApple M1\n\nVersions of relevant libraries:\n[pip3] numpy==2.4.2\n[pip3] torch==2.10.0\n[conda] Could not collect",
+  "transformers_version": "5.2.0",
+  "lm_eval_version": "0.4.12.dev0",
+  "upper_git_hash": null
+}
